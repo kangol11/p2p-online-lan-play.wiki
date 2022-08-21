@@ -6,6 +6,8 @@
 ![](https://i.ibb.co/cCpxcvN/6.png)
 ![](https://ibb.co/yp4Xhbk)
 ![](https://i.ibb.co/DKXQJFM/8.png)
+
+
 has all features game-ranger has only difference with this is it can play any games as long the .exe is cracked to play offline Lan.
 
 maybe non-cracked will work also not tested.
