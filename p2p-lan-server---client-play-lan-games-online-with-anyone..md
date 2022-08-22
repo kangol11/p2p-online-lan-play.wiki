@@ -1,5 +1,6 @@
 youtube video
 https://www.youtube.com/watch?v=lSINaXX-i08
+[![IMAGE ALT TEXT HERE](https://i1.ytimg.com/vi/lSINaXX-i08/hqdefault.jpg)](https://www.youtube.com/watch?v=lSINaXX-i08)
 
 ![](https://i.ibb.co/Fw69WQB/1.png)
 ![](https://i.ibb.co/0ChJx8g/2.png)
