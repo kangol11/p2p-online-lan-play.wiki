@@ -7,6 +7,8 @@
 ![](https://ibb.co/yp4Xhbk)
 ![](https://i.ibb.co/DKXQJFM/8.png)
 
+youtube video
+https://www.youtube.com/watch?v=lSINaXX-i08
 
 has all features game-ranger has only difference with this is it can play any games as long the .exe is cracked to play offline Lan.
 
