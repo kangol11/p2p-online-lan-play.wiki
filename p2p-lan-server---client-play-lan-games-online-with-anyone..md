@@ -2,14 +2,11 @@ youtube video
 https://www.youtube.com/watch?v=lSINaXX-i08
 [![IMAGE ALT TEXT HERE](https://i1.ytimg.com/vi/lSINaXX-i08/hqdefault.jpg)](https://www.youtube.com/watch?v=lSINaXX-i08)
 
-![](https://i.ibb.co/Fw69WQB/1.png)
-![](https://i.ibb.co/0ChJx8g/2.png)
-![](https://i.ibb.co/BgYYVYd/3.png)
-![](https://i.ibb.co/DDjcyqv/4.png)
-![](https://i.ibb.co/Hg7bP1x/5.png)
-![](https://i.ibb.co/cCpxcvN/6.png)
-![](https://ibb.co/yp4Xhbk)
-![](https://i.ibb.co/DKXQJFM/8.png)
+![](https://i.ibb.co/D73rL0N/2022-09-16-114935.png)
+![](https://i.ibb.co/n6gGQ12/2022-09-16-115207.png)
+![](https://i.ibb.co/L09cBLh/2022-09-16-115243.png)
+![](https://i.ibb.co/VY8Y11t/2022-09-16-115318.png)
+
 
 
 
